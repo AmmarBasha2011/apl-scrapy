@@ -24,7 +24,7 @@ pip install scrapy
 
 ## الكلمات اللي بتضيفها
 
-**1471 عنصراً عربياً** (الدوال: 1139، الثوابت: 332).
+**1467 عنصراً عربياً** (الدوال: 1136، الثوابت: 331).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -511,9 +511,6 @@ pip install scrapy
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_HTTP_11_دونلود_هاندلير_أغلق` | `scrapy.core.downloader.handlers.http11.HTTP11DownloadHandler.close` | دالة |
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_HTTP_11_دونلود_هاندلير_دونلود_ريكويست` | `scrapy.core.downloader.handlers.http11.HTTP11DownloadHandler.download_request` | دالة |
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_تونيل_خطأ` | `scrapy.core.downloader.handlers.http11.TunnelError` | دالة |
-| `سكرابي_كور_دونلودير_هاندليرس_هتب_2_H_2_دونلود_هاندلير` | `scrapy.core.downloader.handlers.http2.H2DownloadHandler` | دالة |
-| `سكرابي_كور_دونلودير_هاندليرس_هتب_2_H_2_دونلود_هاندلير_أغلق` | `scrapy.core.downloader.handlers.http2.H2DownloadHandler.close` | دالة |
-| `سكرابي_كور_دونلودير_هاندليرس_هتب_2_H_2_دونلود_هاندلير_دونلود_ريكويست` | `scrapy.core.downloader.handlers.http2.H2DownloadHandler.download_request` | دالة |
 | `سكرابي_كور_سبيديرمو_سبيدير_ميدليوار_ماناجير` | `scrapy.core.spidermw.SpiderMiddlewareManager` | دالة |
 | `سكرابي_كور_سبيديرمو_سبيدير_ميدليوار_ماناجير_بروسيس_بدء` | `scrapy.core.spidermw.SpiderMiddlewareManager.process_start` | دالة |
 | `سكرابي_كور_سبيديرمو_سبيدير_ميدليوار_ماناجير_سكراب_ريسبونس` | `scrapy.core.spidermw.SpiderMiddlewareManager.scrape_response` | دالة |
@@ -1410,7 +1407,6 @@ pip install scrapy
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_ستاتوس` | `scrapy.core.downloader.handlers.http11.STATUS` | ثابت |
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_هيدير` | `scrapy.core.downloader.handlers.http11.HEADER` | ثابت |
 | `سكرابي_كور_دونلودير_هاندليرس_هتب_11_ونكنون_طول` | `scrapy.core.downloader.handlers.http11.UNKNOWN_LENGTH` | ثابت |
-| `سكرابي_كور_دونلودير_هاندليرس_هتب_2_TYPE_تشيكينج` | `scrapy.core.downloader.handlers.http2.TYPE_CHECKING` | ثابت |
 | `سكرابي_كور_سبيديرمو_TYPE_تشيكينج` | `scrapy.core.spidermw.TYPE_CHECKING` | ثابت |
 | `سكرابي_كور_ستشيدولير_TYPE_تشيكينج` | `scrapy.core.scheduler.TYPE_CHECKING` | ثابت |
 | `سكرابي_كور_سكرابير_TYPE_تشيكينج` | `scrapy.core.scraper.TYPE_CHECKING` | ثابت |
